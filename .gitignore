@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Tooling and editor metadata
+.idea/
+
+
+
+# OS files
+Thumbs.db
+Desktop.ini
